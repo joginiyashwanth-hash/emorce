@@ -1,0 +1,119 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f5f5f5;
+}
+
+/* NAVBAR */
+
+nav{
+background:#2c7a7b;
+padding:15px;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+/* HERO */
+
+.hero{
+background:url('https://images.unsplash.com/photo-1542838132-92c53300491e');
+height:300px;
+background-size:cover;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:30px;
+font-weight:bold;
+}
+
+/* PRODUCTS */
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:10px;
+text-align:center;
+box-shadow:0px 0px 10px gray;
+}
+
+.card img{
+width:150px;
+height:150px;
+}
+
+button{
+padding:8px 12px;
+margin:5px;
+border:none;
+background:#2c7a7b;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+button:hover{
+background:green;
+}
+
+/* FORMS */
+
+.form-box{
+width:300px;
+margin:50px auto;
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0px 0px 10px gray;
+}
+
+input,textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+/* CART */
+
+.cart-item{
+background:white;
+padding:10px;
+margin:10px;
+display:flex;
+justify-content:space-between;
+}
+
+/* FOOTER */
+
+footer{
+background:#333;
+color:white;
+padding:20px;
+text-align:center;
+margin-top:20px;
+}
